@@ -1,0 +1,15 @@
+streamlit>=1.39
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4
+plotly>=5.24
+openpyxl>=3.1
+matplotlib>=3.11
+
+# Optional legacy dependencies from the original repository.
+# Install them only if you want to run the old PyCaret notebook workflow.
+# PyCaret is intentionally not required by the redesigned dashboard because
+# it can create dependency conflicts on recent Windows/Python installations.
+# pycaret==3.3.2
+# papermill>=2.6
+# ydata-profiling>=4.18; python_version < "3.14"
